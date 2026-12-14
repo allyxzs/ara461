@@ -1,0 +1,14 @@
+{
+  "name": "loja-exemplo",
+  "version": "1.0.0",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.3.1",
+    "lodash": "^4.17.21",
+    "typescript": "^5.5.4",
+    "grafico-duplo": "^2.1.0",
+    "codec-legado": "^0.9.3",
+    "motor-copyleft": "^3.0.0",
+    "pacote-misterioso": "^1.0.0"
+  }
+}
